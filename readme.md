@@ -34,7 +34,7 @@ The Convocation Center maps and their React support are included together in thi
 
 ## Feature parity
 
-Before replacing the legacy site, review whether parking and safety layers, fire escape routes, campus events, help/support pages, service-worker behavior, and analytics need to be retained or migrated. The React application should not be considered a complete legacy replacement until those choices are confirmed.
+The campus legend highlights faculty/staff, resident, student and accessible parking. The legacy parking and safety layer controls, fire routes, and Help, Support and Learn More pages have no React equivalents in this release. Confirm with maintainers which of these need to return before publishing. Campus events is retired. Service-worker behavior still needs review before deployment. Analytics migration is tracked in AvesTech #78.
 
 ## Licensing
 

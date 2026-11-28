@@ -38,6 +38,9 @@ jobs:
       - name: Extract room data
         run: npm run extract-rooms
 
+      - name: Verify committed room index
+        run: git diff --exit-code -- data/rooms.json
+
       - name: Lint
         run: npm run lint
 
