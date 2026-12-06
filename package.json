@@ -57,7 +57,7 @@
     "grunt-http-server": "^1.4.0",
     "hoek": ">=4.2.1",
     "install-peerdeps": "^3.0.3",
-    "lodash": ">=4.17.21",
+    "lodash": ">=4.18.1",
     "phantomjs": "^1.9.20",
     "susy": "^3.0.5"
   },
